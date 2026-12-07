@@ -1,0 +1,866 @@
+{
+    "objectives": {
+        "bosses": [
+            {
+                "id": "brokenVessel",
+                "name": "Broken Vessel",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "broodinMawlek",
+                "name": "Brooding Mawlek",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "collector",
+                "name": "The Collector",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "dungDefender",
+                "name": "Dung Defender",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "gruzMother",
+                "name": "Gruz Mother",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "hornetProtector",
+                "name": "Hornet Protector",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "hornetSentinel",
+                "name": "Hornet Sentinel",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "matisLords",
+                "name": "Mantis Lords",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nosk",
+                "name": "Nosk",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "soulMaster",
+                "name": "Soul Master",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "traitorLord",
+                "name": "Traitor Lord",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "uumuu",
+                "name": "Uumuu",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "watcherKnight",
+                "name": "Watcher Knight",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "warriorDreams": [
+            {
+                "id": "elderHu",
+                "name": "Elder Hu",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "galien",
+                "name": "Galien",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "gorb",
+                "name": "Gorb",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "markoth",
+                "name": "Markoth",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "marmu",
+                "name": "Marmu",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "noEyes",
+                "name": "No Eyes",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "xero",
+                "name": "Xero",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "colosseumOfFools": [
+            {
+                "id": "warriorTrial",
+                "name": "Trial of the Warrior",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "conquerorTrial",
+                "name": "Trial of the Conqueror",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "foolTrial",
+                "name": "Trial of the Fool",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "charms": [
+            {
+                "id": "waywardCompass",
+                "name": "Wayward Compass",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "gatheringSwarm",
+                "name": "Gathering Swarm",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "stalwartShell",
+                "name": "Stalwart Shell",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "soulCatcher",
+                "name": "Soul Catcher",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "shamanStone",
+                "name": "Shaman Stone",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "soulEater",
+                "name": "Soul Eater",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "dashmaster",
+                "name": "Dashmaster",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "thornsOfAgony",
+                "name": "Thorns of Agony",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "furyOfTheFallen",
+                "name": "Fury of the Fallen",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "fragileHeart",
+                "name": "Fragile Heart",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "fragileGreed",
+                "name": "Fragile Greed",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "fragileStrength",
+                "name": "Fragile Strength",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "spellTwister",
+                "name": "Spell Twister",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "steadyBody",
+                "name": "Steady Body",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "heavyBlow",
+                "name": "Heavy Blow",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "quickSlash",
+                "name": "Quick Slash",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "longnail",
+                "name": "Longnail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "markOfPride",
+                "name": "Mark of Pride",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "baluderShell",
+                "name": "Baldur Shell",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "flukenest",
+                "name": "Flukenest",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "defenderCrest",
+                "name": "Defender's Crest",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "glowingWomb",
+                "name": "Glowing Womb",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "quickFocus",
+                "name": "Quick Focus",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "deepFocus",
+                "name": "Deep Focus",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "lifebloodHeart",
+                "name": "Lifeblood Heart",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "lifebloodCore",
+                "name": "Lifeblood Core",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "joniBlessing",
+                "name": "Joni's Blessing",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "grubsong",
+                "name": "Grubsong",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "grubberflyElegy",
+                "name": "Grubberfly's Elegy",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "hiveblood",
+                "name": "Hiveblood",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "sporeShroom",
+                "name": "Spore Shroom",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "sharpShadow",
+                "name": "Sharp Shadow",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "shapeOfUnn",
+                "name": "Shape of Unn",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nailmasterGlory",
+                "name": "Nailmaster's Glory",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "dreamWielder",
+                "name": "Dream Wielder",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "kingsoul",
+                "name": "Kingsoul",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "equipment": [
+            {
+                "id": "crystalHeart",
+                "name": "Crystal Heart",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "ismaTear",
+                "name": "Isma's Tear",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "kingBrand",
+                "name": "King's Brand",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "mantisClaw",
+                "name": "Mantis Claw",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "monarchWings",
+                "name": "Monarch Wings",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "mothwingCloak",
+                "name": "Mothwing Cloak",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "shadeCloak",
+                "name": "Shade Cloak",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 2,
+                "valueForCompletion": 1
+            }
+        ],
+        "spells": [
+            {
+                "id": "desolateDive",
+                "name": "Desolate Dive",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "descendingDark",
+                "name": "Descending Dark",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "howlingWraiths",
+                "name": "Howling Wraiths",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "abyssShriek",
+                "name": "Abyss Shriek",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "vengefulSpirit",
+                "name": "Vengeful Spirit",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "shadeSoul",
+                "name": "Shade Soul",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "nailArts": [
+            {
+                "id": "cycloneSlash",
+                "name": "Cyclone Slash",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "dashSlash",
+                "name": "Dash Slash",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "greatSlash",
+                "name": "Great Slash",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "maskShards": [
+            {
+                "id": "mask1",
+                "name": "Mask Upgrade 1",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "mask2",
+                "name": "Mask Upgrade 2",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "mask3",
+                "name": "Mask Upgrade 3",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "mask4",
+                "name": "Mask Upgrade 4",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "vesselFragments": [
+            {
+                "id": "vessel1",
+                "name": "Vessel Upgrade 1",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "vessel2",
+                "name": "Vessel Upgrade 2",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "vessel3",
+                "name": "Vessel Upgrade 3",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "nailUpgrades": [
+            {
+                "id": "nail1",
+                "name": "Sharpened Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nail2",
+                "name": "Channeled Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nail3",
+                "name": "Coiled Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nail4",
+                "name": "Pure Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "dreamNailAndEssence": [
+            {
+                "id": "dreamNail",
+                "name": "Dream Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "awakenedDreamNail",
+                "name": "Awakened Dream Nail",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "seerFinalWords",
+                "name": "Seer Final Words",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "dreamers": [
+            {
+                "id": "herrah",
+                "name": "Herrah the Beast",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "lurien",
+                "name": "Lurien the Watcher",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "monomon",
+                "name": "Monomon the Teacher",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "grimmTroupe": [
+            {
+                "id": "dreamshield",
+                "name": "Dreamshield",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "grimmchild",
+                "name": "Grimmchild",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "sprintmaster",
+                "name": "Sprintmaster",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "weaversong",
+                "name": "Weaversong",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "grimm",
+                "name": "Troupe Master Grimm",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "nightmareGrimm",
+                "name": "Nightmare King Grimm / Banishment",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "lifeblood": [
+            {
+                "id": "hiveKnight",
+                "name": "Hive Knight",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ],
+        "godmaster": [
+            {
+                "id": "godtuner",
+                "name": "Godtuner",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "masterPantheon",
+                "name": "Pantheon of the Master",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "artistPantheon",
+                "name": "Pantheon of the Artist",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "sagePantheon",
+                "name": "Pantheon of the Sage",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            },
+            {
+                "id": "knightPantheon",
+                "name": "Pantheon of the Knight",
+                "player1": false,
+                "player2": false,
+                "valueFor112": 1,
+                "valueForCompletion": 1
+            }
+        ]
+    }
+}
