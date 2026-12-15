@@ -38,18 +38,17 @@ def complete_objective():
     objective_id = update["id"]
     player = update["player"]
     completed = update["completed"]
+#    print(update)
 
-    for category in data["objectives"].values():
+    for objective in data["objectives"]:
 
-        for objective in category:
+        if objective["id"] == objective_id:
 
-            if objective["id"] == objective_id:
+            objective[player] = completed
 
-                objective[player] = completed
+            save_data(data)
 
-                save_data(data)
-
-                return jsonify({"success": True})
+            return jsonify({"success": True})
 
     return jsonify({"error": "Objective not found"}), 404
 

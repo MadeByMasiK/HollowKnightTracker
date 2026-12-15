@@ -1,866 +1,958 @@
 {
-    "objectives": {
-        "bosses": [
-            {
-                "id": "brokenVessel",
-                "name": "Broken Vessel",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "broodinMawlek",
-                "name": "Brooding Mawlek",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "collector",
-                "name": "The Collector",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "dungDefender",
-                "name": "Dung Defender",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "gruzMother",
-                "name": "Gruz Mother",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "hornetProtector",
-                "name": "Hornet Protector",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "hornetSentinel",
-                "name": "Hornet Sentinel",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "matisLords",
-                "name": "Mantis Lords",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nosk",
-                "name": "Nosk",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "soulMaster",
-                "name": "Soul Master",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "traitorLord",
-                "name": "Traitor Lord",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "uumuu",
-                "name": "Uumuu",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "watcherKnight",
-                "name": "Watcher Knight",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "warriorDreams": [
-            {
-                "id": "elderHu",
-                "name": "Elder Hu",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "galien",
-                "name": "Galien",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "gorb",
-                "name": "Gorb",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "markoth",
-                "name": "Markoth",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "marmu",
-                "name": "Marmu",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "noEyes",
-                "name": "No Eyes",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "xero",
-                "name": "Xero",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "colosseumOfFools": [
-            {
-                "id": "warriorTrial",
-                "name": "Trial of the Warrior",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "conquerorTrial",
-                "name": "Trial of the Conqueror",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "foolTrial",
-                "name": "Trial of the Fool",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "charms": [
-            {
-                "id": "waywardCompass",
-                "name": "Wayward Compass",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "gatheringSwarm",
-                "name": "Gathering Swarm",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "stalwartShell",
-                "name": "Stalwart Shell",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "soulCatcher",
-                "name": "Soul Catcher",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "shamanStone",
-                "name": "Shaman Stone",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "soulEater",
-                "name": "Soul Eater",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "dashmaster",
-                "name": "Dashmaster",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "thornsOfAgony",
-                "name": "Thorns of Agony",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "furyOfTheFallen",
-                "name": "Fury of the Fallen",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "fragileHeart",
-                "name": "Fragile Heart",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "fragileGreed",
-                "name": "Fragile Greed",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "fragileStrength",
-                "name": "Fragile Strength",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "spellTwister",
-                "name": "Spell Twister",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "steadyBody",
-                "name": "Steady Body",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "heavyBlow",
-                "name": "Heavy Blow",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "quickSlash",
-                "name": "Quick Slash",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "longnail",
-                "name": "Longnail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "markOfPride",
-                "name": "Mark of Pride",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "baluderShell",
-                "name": "Baldur Shell",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "flukenest",
-                "name": "Flukenest",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "defenderCrest",
-                "name": "Defender's Crest",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "glowingWomb",
-                "name": "Glowing Womb",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "quickFocus",
-                "name": "Quick Focus",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "deepFocus",
-                "name": "Deep Focus",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "lifebloodHeart",
-                "name": "Lifeblood Heart",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "lifebloodCore",
-                "name": "Lifeblood Core",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "joniBlessing",
-                "name": "Joni's Blessing",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "grubsong",
-                "name": "Grubsong",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "grubberflyElegy",
-                "name": "Grubberfly's Elegy",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "hiveblood",
-                "name": "Hiveblood",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "sporeShroom",
-                "name": "Spore Shroom",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "sharpShadow",
-                "name": "Sharp Shadow",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "shapeOfUnn",
-                "name": "Shape of Unn",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nailmasterGlory",
-                "name": "Nailmaster's Glory",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "dreamWielder",
-                "name": "Dream Wielder",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "kingsoul",
-                "name": "Kingsoul",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "equipment": [
-            {
-                "id": "crystalHeart",
-                "name": "Crystal Heart",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "ismaTear",
-                "name": "Isma's Tear",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "kingBrand",
-                "name": "King's Brand",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "mantisClaw",
-                "name": "Mantis Claw",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "monarchWings",
-                "name": "Monarch Wings",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "mothwingCloak",
-                "name": "Mothwing Cloak",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "shadeCloak",
-                "name": "Shade Cloak",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 2,
-                "valueForCompletion": 1
-            }
-        ],
-        "spells": [
-            {
-                "id": "desolateDive",
-                "name": "Desolate Dive",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "descendingDark",
-                "name": "Descending Dark",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "howlingWraiths",
-                "name": "Howling Wraiths",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "abyssShriek",
-                "name": "Abyss Shriek",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "vengefulSpirit",
-                "name": "Vengeful Spirit",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "shadeSoul",
-                "name": "Shade Soul",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "nailArts": [
-            {
-                "id": "cycloneSlash",
-                "name": "Cyclone Slash",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "dashSlash",
-                "name": "Dash Slash",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "greatSlash",
-                "name": "Great Slash",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "maskShards": [
-            {
-                "id": "mask1",
-                "name": "Mask Upgrade 1",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "mask2",
-                "name": "Mask Upgrade 2",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "mask3",
-                "name": "Mask Upgrade 3",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "mask4",
-                "name": "Mask Upgrade 4",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "vesselFragments": [
-            {
-                "id": "vessel1",
-                "name": "Vessel Upgrade 1",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "vessel2",
-                "name": "Vessel Upgrade 2",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "vessel3",
-                "name": "Vessel Upgrade 3",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "nailUpgrades": [
-            {
-                "id": "nail1",
-                "name": "Sharpened Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nail2",
-                "name": "Channeled Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nail3",
-                "name": "Coiled Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nail4",
-                "name": "Pure Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "dreamNailAndEssence": [
-            {
-                "id": "dreamNail",
-                "name": "Dream Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "awakenedDreamNail",
-                "name": "Awakened Dream Nail",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "seerFinalWords",
-                "name": "Seer Final Words",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "dreamers": [
-            {
-                "id": "herrah",
-                "name": "Herrah the Beast",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "lurien",
-                "name": "Lurien the Watcher",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "monomon",
-                "name": "Monomon the Teacher",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "grimmTroupe": [
-            {
-                "id": "dreamshield",
-                "name": "Dreamshield",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "grimmchild",
-                "name": "Grimmchild",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "sprintmaster",
-                "name": "Sprintmaster",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "weaversong",
-                "name": "Weaversong",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "grimm",
-                "name": "Troupe Master Grimm",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "nightmareGrimm",
-                "name": "Nightmare King Grimm / Banishment",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "lifeblood": [
-            {
-                "id": "hiveKnight",
-                "name": "Hive Knight",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ],
-        "godmaster": [
-            {
-                "id": "godtuner",
-                "name": "Godtuner",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "masterPantheon",
-                "name": "Pantheon of the Master",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "artistPantheon",
-                "name": "Pantheon of the Artist",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "sagePantheon",
-                "name": "Pantheon of the Sage",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            },
-            {
-                "id": "knightPantheon",
-                "name": "Pantheon of the Knight",
-                "player1": false,
-                "player2": false,
-                "valueFor112": 1,
-                "valueForCompletion": 1
-            }
-        ]
-    }
+    "objectives": [
+        {
+            "id": "brokenVessel",
+            "name": "Broken Vessel",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/30/B_Broken_Vessel-2.png"
+        },
+        {
+            "id": "broodinMawlek",
+            "name": "Brooding Mawlek",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/4/42/B_Brooding_Mawlek2.png/300px-B_Brooding_Mawlek2.png"
+        },
+        {
+            "id": "collector",
+            "name": "The Collector",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/d/d5/B_Collector.png/300px-B_Collector.png"
+        },
+        {
+            "id": "dungDefender",
+            "name": "Dung Defender",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/0e/B_Dung_Defender.png/300px-B_Dung_Defender.png"
+        },
+        {
+            "id": "falseKnight",
+            "name": "False Knight",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/98/B_False_Knight.png/300px-B_False_Knight.png"
+        },
+        {
+            "id": "gruzMother",
+            "name": "Gruz Mother",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/9f/B_Gruz_Mother.png/300px-B_Gruz_Mother.png"
+        },
+        {
+            "id": "hornetProtector",
+            "name": "Hornet Protector",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/16/Hornet_Idle.png"
+        },
+        {
+            "id": "hornetSentinel",
+            "name": "Hornet Sentinel",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/89/B_Hornet.png/300px-B_Hornet.png"
+        },
+        {
+            "id": "matisLords",
+            "name": "Mantis Lords",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/d/d6/B_Mantis_Lords.png/300px-B_Mantis_Lords.png"
+        },
+        {
+            "id": "nosk",
+            "name": "Nosk",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a8/B_Nosk.png/300px-B_Nosk.png"
+        },
+        {
+            "id": "soulMaster",
+            "name": "Soul Master",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/7/72/B_Soul_Master.png/300px-B_Soul_Master.png"
+        },
+        {
+            "id": "traitorLord",
+            "name": "Traitor Lord",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/2/2c/B_Traitor_Lord.png/300px-B_Traitor_Lord.png"
+        },
+        {
+            "id": "uumuu",
+            "name": "Uumuu",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/4/49/B_Uumuu.png/300px-B_Uumuu.png"
+        },
+        {
+            "id": "watcherKnight",
+            "name": "Watcher Knight",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/8/87/B_Watcher_Knight.png/300px-B_Watcher_Knight.png"
+        },
+        {
+            "id": "elderHu",
+            "name": "Elder Hu",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/27/Elder_Hu_without_Essence.png"
+        },
+        {
+            "id": "galien",
+            "name": "Galien",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/89/Galien_without_Essence.png"
+        },
+        {
+            "id": "gorb",
+            "name": "Gorb",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/be/Gorb_without_Essence.png"
+        },
+        {
+            "id": "markoth",
+            "name": "Markoth",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/10/Markoth_without_Essence.png/300px-Markoth_without_Essence.png"
+        },
+        {
+            "id": "marmu",
+            "name": "Marmu",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/84/Marmu_without_Essence.png"
+        },
+        {
+            "id": "noEyes",
+            "name": "No Eyes",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/0e/No_Eyes_without_Essence.png/300px-No_Eyes_without_Essence.png"
+        },
+        {
+            "id": "xero",
+            "name": "Xero",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/a/a8/Xero_without_Essence.png/300px-Xero_without_Essence.png"
+        },
+        {
+            "id": "warriorTrial",
+            "name": "Trial of the Warrior",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/b0/Trial_of_the_Warrior.png/223px-Trial_of_the_Warrior.png"
+        },
+        {
+            "id": "conquerorTrial",
+            "name": "Trial of the Conqueror",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/0/05/Trial_of_the_Conqueror.png/204px-Trial_of_the_Conqueror.png"
+        },
+        {
+            "id": "foolTrial",
+            "name": "Trial of the Fool",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/c/ca/Trial_of_the_Fool.png/300px-Trial_of_the_Fool.png"
+        },
+        {
+            "id": "waywardCompass",
+            "name": "Wayward Compass",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7d/Wayward_Compass.png"
+        },
+        {
+            "id": "gatheringSwarm",
+            "name": "Gathering Swarm",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8a/Gathering_Swarm.png"
+        },
+        {
+            "id": "stalwartShell",
+            "name": "Stalwart Shell",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f2/Stalwart_Shell.png"
+        },
+        {
+            "id": "soulCatcher",
+            "name": "Soul Catcher",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/ca/Soul_Catcher.png"
+        },
+        {
+            "id": "shamanStone",
+            "name": "Shaman Stone",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5e/Shaman_Stone.png"
+        },
+        {
+            "id": "soulEater",
+            "name": "Soul Eater",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6c/Soul_Eater.png"
+        },
+        {
+            "id": "dashmaster",
+            "name": "Dashmaster",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/70/Dashmaster.png"
+        },
+        {
+            "id": "thornsOfAgony",
+            "name": "Thorns of Agony",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8f/Thorns_of_Agony.png"
+        },
+        {
+            "id": "furyOfTheFallen",
+            "name": "Fury of the Fallen",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4f/Fury_of_the_Fallen.png"
+        },
+        {
+            "id": "fragileHeart",
+            "name": "Fragile Heart",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/13/Fragile_Heart.png"
+        },
+        {
+            "id": "fragileGreed",
+            "name": "Fragile Greed",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b6/Fragile_Greed.png"
+        },
+        {
+            "id": "fragileStrength",
+            "name": "Fragile Strength",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7b/Fragile_Strength.png"
+        },
+        {
+            "id": "spellTwister",
+            "name": "Spell Twister",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/3/33/Spell_Twister.png"
+        },
+        {
+            "id": "steadyBody",
+            "name": "Steady Body",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f5/Steady_Body.png"
+        },
+        {
+            "id": "heavyBlow",
+            "name": "Heavy Blow",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/f6/Heavy_Blow.png"
+        },
+        {
+            "id": "quickSlash",
+            "name": "Quick Slash",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5f/Quick_Slash.png"
+        },
+        {
+            "id": "longnail",
+            "name": "Longnail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/d/d1/Longnail.png"
+        },
+        {
+            "id": "markOfPride",
+            "name": "Mark of Pride",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mark_of_Pride.png"
+        },
+        {
+            "id": "baluderShell",
+            "name": "Baldur Shell",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/21/Baldur_Shell.png"
+        },
+        {
+            "id": "flukenest",
+            "name": "Flukenest",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/79/Flukenest.png"
+        },
+        {
+            "id": "defenderCrest",
+            "name": "Defender's Crest",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/56/Defender%27s_Crest.png"
+        },
+        {
+            "id": "glowingWomb",
+            "name": "Glowing Womb",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/c6/Glowing_Womb.png"
+        },
+        {
+            "id": "quickFocus",
+            "name": "Quick Focus",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6a/Quick_Focus.png"
+        },
+        {
+            "id": "deepFocus",
+            "name": "Deep Focus",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ea/Deep_Focus.png"
+        },
+        {
+            "id": "lifebloodHeart",
+            "name": "Lifeblood Heart",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/7c/Lifeblood_Heart.png"
+        },
+        {
+            "id": "lifebloodCore",
+            "name": "Lifeblood Core",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/81/Lifeblood_Core.png"
+        },
+        {
+            "id": "joniBlessing",
+            "name": "Joni's Blessing",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/67/Joni%27s_Blessing.png"
+        },
+        {
+            "id": "grubsong",
+            "name": "Grubsong",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/78/Grubsong.png"
+        },
+        {
+            "id": "grubberflyElegy",
+            "name": "Grubberfly's Elegy",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bd/Grubberfly%27s_Elegy.png"
+        },
+        {
+            "id": "hiveblood",
+            "name": "Hiveblood",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/eb/Hiveblood.png"
+        },
+        {
+            "id": "sporeShroom",
+            "name": "Spore Shroom",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/78/Spore_Shroom.png"
+        },
+        {
+            "id": "sharpShadow",
+            "name": "Sharp Shadow",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/13/Sharp_Shadow.png"
+        },
+        {
+            "id": "shapeOfUnn",
+            "name": "Shape of Unn",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b4/Shape_of_Unn.png"
+        },
+        {
+            "id": "nailmasterGlory",
+            "name": "Nailmaster's Glory",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/0f/Nailmaster%27s_Glory.png"
+        },
+        {
+            "id": "dreamWielder",
+            "name": "Dream Wielder",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/94/Dream_Wielder.png"
+        },
+        {
+            "id": "kingsoul",
+            "name": "Kingsoul / Void Heart",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "./static/images/KingsoulVoidHeart.png"
+        },
+        {
+            "id": "crystalHeart",
+            "name": "Crystal Heart",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e8/Icon_HK_Crystal_Heart.png"
+        },
+        {
+            "id": "ismaTear",
+            "name": "Isma's Tear",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8c/Icon_HK_Isma%27s_Tear.png"
+        },
+        {
+            "id": "kingBrand",
+            "name": "King's Brand",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/8/8f/Kings_Brand_inventory.png"
+        },
+        {
+            "id": "mantisClaw",
+            "name": "Mantis Claw",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/Icon_HK_Mantis_Claw.png"
+        },
+        {
+            "id": "monarchWings",
+            "name": "Monarch Wings",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/9b/Icon_HK_Monarch_Wings.png"
+        },
+        {
+            "id": "mothwingCloak",
+            "name": "Mothwing Cloak",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a2/Icon_HK_Mothwing_Cloak.png"
+        },
+        {
+            "id": "shadeCloak",
+            "name": "Shade Cloak",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 2,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/75/Icon_HK_Shade_Cloak.png"
+        },
+        {
+            "id": "desolateDive",
+            "name": "Desolate Dive",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/c/c3/Icon_HK_Desolate_Dive.png"
+        },
+        {
+            "id": "descendingDark",
+            "name": "Descending Dark",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a1/Icon_HK_Descending_Dark.png"
+        },
+        {
+            "id": "howlingWraiths",
+            "name": "Howling Wraiths",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/1/16/Icon_HK_Howling_Wraiths.png"
+        },
+        {
+            "id": "abyssShriek",
+            "name": "Abyss Shriek",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bf/Icon_HK_Abyss_Shriek.png"
+        },
+        {
+            "id": "vengefulSpirit",
+            "name": "Vengeful Spirit",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/ab/Icon_HK_Vengeful_Spirit.png"
+        },
+        {
+            "id": "shadeSoul",
+            "name": "Shade Soul",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ef/Icon_HK_Shade_Soul.png"
+        },
+        {
+            "id": "cycloneSlash",
+            "name": "Cyclone Slash",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4f/Icon_HK_Cyclone_Slash.png"
+        },
+        {
+            "id": "dashSlash",
+            "name": "Dash Slash",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/fd/Icon_HK_Dash_Slash.png"
+        },
+        {
+            "id": "greatSlash",
+            "name": "Great Slash",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/43/Icon_HK_Great_Slash.png"
+        },
+        {
+            "id": "mask1",
+            "name": "Mask Upgrade 1",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/69/Mask_Shard.png"
+        },
+        {
+            "id": "mask2",
+            "name": "Mask Upgrade 2",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/48/Mask_Shard_2.png"
+        },
+        {
+            "id": "mask3",
+            "name": "Mask Upgrade 3",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/55/Mask_Shard_3.png"
+        },
+        {
+            "id": "mask4",
+            "name": "Mask Upgrade 4",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/20/Ancient_Mask.png"
+        },
+        {
+            "id": "vessel1",
+            "name": "Vessel Upgrade 1",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png"
+        },
+        {
+            "id": "vessel2",
+            "name": "Vessel Upgrade 2",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Vessel_Fragment.png"
+        },
+        {
+            "id": "vessel3",
+            "name": "Vessel Upgrade 3",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4c/Soul_Vessel.png"
+        },
+        {
+            "id": "nail1",
+            "name": "Sharpened Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/0/0e/Nail_2_Sharpened_Nail.png"
+        },
+        {
+            "id": "nail2",
+            "name": "Channeled Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/29/Nail_3_Channelled_Nail.png"
+        },
+        {
+            "id": "nail3",
+            "name": "Coiled Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e4/Nail_4_Coiled_Nail.png"
+        },
+        {
+            "id": "nail4",
+            "name": "Pure Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/4a/Nail_5_Pure_Nail.png"
+        },
+        {
+            "id": "dreamNail",
+            "name": "Dream Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/a/a2/Icon_HK_Dream_Nail.png"
+        },
+        {
+            "id": "awakenedDreamNail",
+            "name": "Awakened Dream Nail",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/b0/Icon_HK_Awoken_Dream_Nail.png"
+        },
+        {
+            "id": "seerFinalWords",
+            "name": "Seer Final Words",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/ee/Seer.png"
+        },
+        {
+            "id": "herrah",
+            "name": "Herrah the Beast",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/b/bc/Herrah.png"
+        },
+        {
+            "id": "lurien",
+            "name": "Lurien the Watcher",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/7/77/Lurien.png"
+        },
+        {
+            "id": "monomon",
+            "name": "Monomon the Teacher",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": true,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/14/Monomon.png/202px-Monomon.png"
+        },
+        {
+            "id": "dreamshield",
+            "name": "Dreamshield",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/4/47/Dreamshield.png"
+        },
+        {
+            "id": "grimmchild",
+            "name": "Grimmchild",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/6/6a/Grimmchild01.png"
+        },
+        {
+            "id": "sprintmaster",
+            "name": "Sprintmaster",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/e/e9/Sprintmaster.png"
+        },
+        {
+            "id": "weaversong",
+            "name": "Weaversong",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/2/26/Weaversong.png"
+        },
+        {
+            "id": "grimm",
+            "name": "Troupe Master Grimm",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/5/5b/B_Grimm.png"
+        },
+        {
+            "id": "nightmareGrimm",
+            "name": "Nightmare King Grimm / Banishment",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/95/Nightmare_King_without_Essence.png"
+        },
+        {
+            "id": "hiveKnight",
+            "name": "Hive Knight",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/f/fd/Hive_Knight.png"
+        },
+        {
+            "id": "godtuner",
+            "name": "Godtuner",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/9/92/Godtuner.png"
+        },
+        {
+            "id": "masterPantheon",
+            "name": "Pantheon of the Master",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/1/19/Achievement_Brotherhood.png/64px-Achievement_Brotherhood.png"
+        },
+        {
+            "id": "artistPantheon",
+            "name": "Pantheon of the Artist",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/b/b1/Achievement_Inspiration.png/64px-Achievement_Inspiration.png"
+        },
+        {
+            "id": "sagePantheon",
+            "name": "Pantheon of the Sage",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/2/2e/Achievement_Focus.png/64px-Achievement_Focus.png"
+        },
+        {
+            "id": "knightPantheon",
+            "name": "Pantheon of the Knight",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 1,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/9/99/Achievement_Soul_%26_Shade.png/64px-Achievement_Soul_%26_Shade.png"
+        },
+        {
+            "id": "radiance",
+            "name": "Radiance",
+            "player1": false,
+            "player2": false,
+            "valueFor112": 0,
+            "neededForCompletion": false,
+            "imgUrl": "https://cdn.wikimg.net/en/hkwiki/images/thumb/5/52/B_Radiance.png/300px-B_Radiance.png"
+        }
+    ]
 }
