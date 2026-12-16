@@ -40,6 +40,8 @@ async function updateObjective(id, player) {
 
     const result = await response.json()
 
+    await updateObjectiveStyle(item.id, item.player1)
+
     if (!response.ok) {
         throw new Error(result.error || "Update failed")
     }
@@ -58,16 +60,34 @@ async function createTable() {
 function addElement(item) {
     const newDiv = document.createElement("div")
     newDiv.setAttribute("id", item.id)
-    newDiv.setAttribute("class", "grid")
+    if (item.player1 == true) {
+        newDiv.setAttribute("class", "grid-true")
+    } else {
+        newDiv.setAttribute("class", "grid-false")
+    }
     newDiv.setAttribute("onclick", `updateObjective("${item.id}", "player1")`)
     const paragraph = document.createElement("p")
     const text = document.createTextNode(item.name)
     paragraph.appendChild(text);
     const img = document.createElement("img")
     img.setAttribute("src", item.imgUrl)
-    newDiv.appendChild(paragraph)
+    const lineSwitch = document.createElement("br")
     newDiv.appendChild(img)
-    document.getElementById(item.neededForCompletion ? "completion" : item.valueFor112 > 0 ? "112percentage" : "radiance").appendChild(newDiv)
+    newDiv.appendChild(lineSwitch)
+    newDiv.appendChild(paragraph)
+    document.getElementById(item.neededForCompletion ? "completion" : item.valueFor112 > 0 ? "fullCompletion" : "radianceDiv").appendChild(newDiv)
+}
+
+async function updateObjectiveStyle(id, status) {
+    if (status == false) {
+        const item = document.getElementById(id)
+        item.classList.toggle("grid-true")
+        item.classList.toggle("grid-false")
+    } else if (status != false) {
+        const item = document.getElementById(id)
+        item.classList.toggle("grid-false")
+        item.classList.toggle("grid-true")
+    }
 }
 
 createTable();
